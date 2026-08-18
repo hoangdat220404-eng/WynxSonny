@@ -1,0 +1,4 @@
+project_id = "lrtmhyabszjniglxwfts"
+
+[functions.cancel-unpaid-orders]
+verify_jwt = false
